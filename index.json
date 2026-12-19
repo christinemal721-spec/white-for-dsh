@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "title": {
+    "en": "White for DSH",
+    "zh": "White for DSH"
+  },
+  "description": {
+    "en": "A community index for the White for DSH plugin.",
+    "zh": "White for DSH 插件的社区索引。"
+  },
+  "metadata": {
+    "categories": {
+      "interface": {
+        "title": {
+          "en": "Interface & themes",
+          "zh": "界面与主题"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "white-for-dsh",
+      "title": {
+        "en": "White for DSH",
+        "zh": "White for DSH"
+      },
+      "description": {
+        "en": "Embed the DS-WHITE chat frontend as a sidebar panel in DeepSeek Harness, with DSH model access, deep-thinking mapping, four color palettes, a local background image and opacity controls.",
+        "zh": "在 DeepSeek Harness 左侧栏嵌入 DS-WHITE 聊天界面；模型列表跟随 DSH 默认 provider，支持深度思考、四套主题、本机背景图与透明度调节。"
+      },
+      "icon": "https://raw.githubusercontent.com/christinemal721-spec/white-for-dsh/main/icon.svg",
+      "author": "Christine",
+      "homepage": "https://github.com/christinemal721-spec/white-for-dsh",
+      "repository": {
+        "url": "https://github.com/christinemal721-spec/white-for-dsh"
+      },
+      "metadata": {
+        "category": "interface",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "white",
+          "chat",
+          "theme",
+          "appearance",
+          "background",
+          "panel"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.16",
+          "publishTimestamp": 1797689907,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    }
+  ]
+}
