@@ -35,6 +35,7 @@
 ## 模型
 
 - 模型列表跟随 DSH 当前默认 provider；在 DSH 中配置的模型会出现在模型面板里。Host 通过 `ctx.agentDefaultModel.currentSelection()` 和 `ctx.llm.listModels()` 读取，再调用 `ctx.llm.stream()`。要换 provider，先在 DSH 的模型选择器里切换。
+- 请使用按量计费的百炼 API Key（`sk-` 开头）。据阿里云客服反馈，Token Plan 个人版（`sk-sp-` 专属 Key）仅限其官方指定的编程/智能体工具，DSH 及本插件不在当前支持范围内，请勿将 Token Plan Key 用于本插件。
 
 ## 数据与隐私
 
