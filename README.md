@@ -9,7 +9,7 @@
 
 - 保留 DS-WHITE 的对话界面、会话列表与本地历史。
 - **模型来自 DSH**：模型列表和默认模型跟随 DSH 当前默认 provider / model；其他 provider 通过 DSH 的 `ctx.llm.stream` 调用，密钥和端点由 DSH 管理，浏览器里只有占位 key。
-- **深度思考**：非 raw 通路把开关映射到 DSH 的 `reasoningEffort`。关闭时传 `off`，开启时用当前/模型默认的启用档（例如 `deepseek-flash` 的 `high`）；模型必须同时支持 `off` 和一个启用档才显示开关。
+- **深度思考**：把开关映射到 DSH 的 `reasoningEffort`。关闭时传 `off`，开启时用当前/模型默认的启用档（例如 `deepseek-flash` 的 `high`）；模型必须同时支持 `off` 和一个启用档才显示开关。
 - **四套主题色**（来自 GM-WHITE）：深海 `ocean`、暮色 `seoul`、银盐 `silver`、雪松 `nordic`。
 - **外观个性化**：可上传本机背景图（png / jpeg / webp / gif，≤ 20 MB），并单独调节背景图、气泡、输入框的背景透明度。字体大小、透明度共用一个实时预览。
 - 图片输入会通过 DSH attachment 传给能接收图片的模型。
@@ -32,20 +32,9 @@
 
 在 **插件 → 发现** 里点击「添加索引源」（或索引菜单里的「管理索引源…」）添加这个地址，然后搜索 `white` 或 `White for DSH` 即可找到本插件。当前索引中 `1.0.16` 的安装来源是 npm 包 `white-for-dsh`（该 npm 版本发布后安装才会成功）。
 
-## 模型与配置
+## 模型
 
-- 默认走 **DSH 通路**：Host 用 `ctx.agentDefaultModel.currentSelection()` 和 `ctx.llm.listModels()` 取模型，再调用 `ctx.llm.stream()`。模型面板只列 DSH 默认 provider 的模型；要换 provider，先在 DSH 的模型选择器里切换。
-- 可选的 **raw 通路**只用于“DSH 默认 provider 恰好等于这里配置的 OpenAI 兼容端点”的情况。在 `cordis.patch.yml` 的 `white-for-dsh` 行下配置：
-
-```yaml
-config:
-  provider: qwen-token-plan-individual-cn
-  baseURL: https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
-  apiKeyEnv: QWEN_TOKEN_PLAN_INDIVIDUAL_CN_API_KEY
-  defaultModel: deepseek-v4.1-flash-1017
-```
-
-- `apiKeyEnv` 是 DSH 的凭据引用名，不是密钥本身。不配置时直接使用 DSH 默认通路。
+- 模型列表跟随 DSH 当前默认 provider；在 DSH 中配置的模型会出现在模型面板里。Host 通过 `ctx.agentDefaultModel.currentSelection()` 和 `ctx.llm.listModels()` 读取，再调用 `ctx.llm.stream()`。要换 provider，先在 DSH 的模型选择器里切换。
 
 ## 数据与隐私
 
