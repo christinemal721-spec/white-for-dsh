@@ -35,7 +35,7 @@
 ## 模型
 
 - 模型列表跟随 DSH 当前默认 provider；在 DSH 中配置的模型会出现在模型面板里。Host 通过 `ctx.agentDefaultModel.currentSelection()` 和 `ctx.llm.listModels()` 读取，再调用 `ctx.llm.stream()`。要换 provider，先在 DSH 的模型选择器里切换。
-- Token Plan 用户请按阿里云的 [DSH 官方接入指南](https://help.aliyun.com/zh/model-studio/deepseek-harness) 在 DSH 中配置内置 provider。阿里云客服确认 DSH 本体支持该用法，但官方文档未说明第三方插件通过 DSH 内置 provider 调用是否属于允许范围，使用前请向阿里云客服确认具体条款。
+- 本插件不内置模型服务或 API Key；模型调用使用 DSH 中已配置的 provider 和凭据。各 provider 的使用范围、计费与限额以 DSH 和对应服务方的条款为准。
 
 ## 数据与隐私
 
