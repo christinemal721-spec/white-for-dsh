@@ -30,7 +30,7 @@
 
 `https://christinemal721-spec.github.io/white-for-dsh/index.json`
 
-在 **插件 → 发现** 里点击「添加索引源」（或索引菜单里的「管理索引源…」）添加这个地址，然后搜索 `white` 或 `White for DSH` 即可找到本插件。当前索引中 `1.0.16` 的安装来源是 npm 包 `white-for-dsh`（该 npm 版本发布后安装才会成功）。
+在 **插件 → 发现** 里点击「添加索引源」（或索引菜单里的「管理索引源…」）添加这个地址，然后搜索 `white` 或 `White for DSH` 即可找到本插件。当前索引中的安装来源是 npm 包 `white-for-dsh`。
 
 ## 模型
 
