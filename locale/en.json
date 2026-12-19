@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "White for DSH",
+    "description": "Embeds the DS-WHITE chat frontend as a sidebar panel in DeepSeek Harness. The model list and default model follow the DSH default provider and selection. Other DSH providers are called through ctx.llm.stream, with credentials and endpoints owned by DSH; the browser only holds a placeholder. Deep-thinking maps to DSH reasoningEffort. Includes four GM-WHITE color palettes, a local background image with opacity controls, and a shared appearance preview. Chats remain in White's local browser storage and are not written to DSH Session logs. Web search, balance lookup, voice input, read-aloud and PWA update notices are disabled in this embedded build."
+  }
+}
