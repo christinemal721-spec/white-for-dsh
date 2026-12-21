@@ -1,6 +1,6 @@
 {
   "name": "white-for-dsh",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "description": "Bring the DS-WHITE chat frontend into DeepSeek Harness as a sidebar panel, with DSH model access, themes and appearance controls.",
   "type": "module",
   "license": "MIT",

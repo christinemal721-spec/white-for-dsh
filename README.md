@@ -10,13 +10,19 @@
 - 保留 DS-WHITE 的对话界面、会话列表与本地历史。
 - **模型来自 DSH**：模型列表和默认模型跟随 DSH 当前默认 provider / model；其他 provider 通过 DSH 的 `ctx.llm.stream` 调用，密钥和端点由 DSH 管理，浏览器里只有占位 key。
 - **深度思考**：把开关映射到 DSH 的 `reasoningEffort`。关闭时传 `off`，开启时用当前/模型默认的启用档（例如 `deepseek-flash` 的 `high`）；模型必须同时支持 `off` 和一个启用档才显示开关。
-- **四套主题色**（来自 GM-WHITE）：深海 `ocean`、暮色 `seoul`、银盐 `silver`、雪松 `nordic`。
+- **五套主题色**：深海 `ocean`、暮色 `seoul`、银盐 `silver`、冬境 `nordic`、余烬 `ember`。
 - **外观个性化**：可上传本机背景图（png / jpeg / webp / gif，≤ 20 MB），并单独调节背景图、气泡、输入框的背景透明度。字体大小、透明度共用一个实时预览。
 - 图片输入会通过 DSH attachment 传给能接收图片的模型。
 
+## 1.0.21 更新
+
+- 欢迎页根据本地时间和对话间隔显示问候。已设置且可识别的城市可用于本地估算日出日落。
+- 更新对话参数、主题色卡和设置交互。背景图延伸至标题栏，输入时保持画面比例。
+- 默认对话不含预设人格，不读取旧版人格配置。模型和推理能力继续由 DSH 提供。
+
 ## 环境
 
-本版本在 **DSH Desktop 0.3.0-rc.4（Windows）** 上测试。
+此前版本在 **DSH Desktop 0.3.0-rc.4（Windows）** 上测试。
 
 ## 安装
 
@@ -57,8 +63,8 @@
 
 ## 来源
 
-- 前端来自 [christinemal721-spec/DS-WHITE](https://github.com/christinemal721-spec/DS-WHITE)，基于提交 `90ddbb4fd4ade5620be04dde8afdd31f8729e0c3`。
-- 四套主题色取自 [christinemal721-spec/GM-WHITE](https://github.com/christinemal721-spec/GM-WHITE)。
+- 前端来自 [christinemal721-spec/DS-WHITE](https://github.com/christinemal721-spec/DS-WHITE)，嵌入版基于提交 `90ddbb4fd4ade5620be04dde8afdd31f8729e0c3`。
+- 合入 DS-WHITE `41201ae` 的界面更新，保留 DSH 独立桥接和存储。
 - DSH 插件桥接、适配与外观改动由 Christine 维护。
 
 ## 许可
