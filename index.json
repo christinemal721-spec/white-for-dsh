@@ -26,8 +26,8 @@
         "zh": "White for DSH"
       },
       "description": {
-        "en": "Embed the DS-WHITE chat frontend as a sidebar panel in DeepSeek Harness, with DSH model access, deep-thinking mapping, four color palettes, a local background image and opacity controls.",
-        "zh": "在 DeepSeek Harness 左侧栏嵌入 DS-WHITE 聊天界面；模型列表跟随 DSH 默认 provider，支持深度思考、四套主题、本机背景图与透明度调节。"
+        "en": "Embed the DS-WHITE chat frontend as a sidebar panel in DeepSeek Harness, with DSH model access, deep-thinking mapping, five color palettes, a local background image and opacity controls.",
+        "zh": "在 DeepSeek Harness 左侧栏嵌入 DS-WHITE 聊天界面；模型列表跟随 DSH 默认 provider，支持深度思考、五套主题、本机背景图与透明度调节。"
       },
       "icon": "https://christinemal721-spec.github.io/white-for-dsh/icon.svg",
       "author": "Christine",
@@ -52,8 +52,8 @@
       },
       "versions": [
         {
-          "version": "1.0.20",
-          "publishTimestamp": 1797769944,
+          "version": "1.0.21",
+          "publishTimestamp": 1797857571,
           "source": {
             "type": "npm"
           },
